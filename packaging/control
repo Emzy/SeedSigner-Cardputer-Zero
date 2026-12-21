@@ -1,0 +1,9 @@
+Package: seedsigner-cardputer
+Version: 0.14.0
+Architecture: arm64
+Maintainer: CardputerZero local build <local@localhost.invalid>
+Section: utils
+Priority: optional
+Depends: python3 (>= 3.10), python3-pil (>= 9.1), python3-qrcode, python3-evdev, rpicam-apps-core, python3-zxing-cpp, python3-numpy, fonts-dejavu-core
+Description: Unofficial SeedSigner development app for CardputerZero
+ In-memory BIP39 and PSBT test workflows. Never use real wallet seeds.

@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+ulimit -c 0
+cd /usr/lib/seedsigner-cardputer
+exec /usr/bin/python3 -EsB -m probe.device

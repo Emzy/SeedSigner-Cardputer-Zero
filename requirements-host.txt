@@ -1,0 +1,7 @@
+numpy==2.5.5
+pillow==13.0.0
+# Match CardputerZero QR mask selection for the public transcription grids.
+qrcode==8.2
+zxing-cpp==3.2.2
+pytest==9.2.0
+cryptography==51.0.1

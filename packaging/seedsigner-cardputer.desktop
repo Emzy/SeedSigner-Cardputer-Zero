@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SeedSigner Lab
+Comment=BIP39 and QR testing with public data
+Exec=/usr/bin/seedsigner-cardputer
+Icon=share/images/seedsigner-cardputer.png
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+X-Gh0st-Permissions=camera;
