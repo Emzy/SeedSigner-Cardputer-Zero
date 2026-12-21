@@ -1,4 +1,4 @@
-# SeedSigner Lab for CardputerZero
+# SeedSigner Lab for CardputerZero (made with AI)
 
 **Experimental 0.14.0 • Public test phrases only. Never enter, scan or fund a real wallet.** This unofficial port accepts English 12- and 24-word BIP39 phrases and 12-word native SegWit Electrum seeds. It cannot tell a public example from a private wallet. Gh0st OS is networked, other software can observe the device, and Python cannot guarantee secure memory erasure. The app keeps seed state in process memory, disables core dumps in its launcher script and has no seed-save feature.
 
