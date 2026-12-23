@@ -1,7 +1,7 @@
 Package: seedsigner-cardputer
 Version: 0.14.0
 Architecture: arm64
-Maintainer: CardputerZero local build <local@localhost.invalid>
+Maintainer: Stephan Oeste <emzy@emzy.de>
 Section: utils
 Priority: optional
 Depends: python3 (>= 3.10), python3-pil (>= 9.1), python3-qrcode, python3-evdev, rpicam-apps-core, python3-zxing-cpp, python3-numpy, fonts-dejavu-core
